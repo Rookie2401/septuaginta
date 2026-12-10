@@ -1,0 +1,462 @@
+{
+  "title": "The Septuagint",
+  "edition": {
+    "editor": "Sir Lancelot Charles Lee Brenton",
+    "title": "The Septuagint Version of the Old Testament, with an English Translation; and with Various Readings and Critical Notes (and the Apocrypha)",
+    "publisher": "Samuel Bagster and Sons (London)",
+    "year": "1851",
+    "yearNote": "The year the source gives for the Greek-and-English edition. No 1851 title page was seen for this record; the printed pages read for it are a Bagster reprint (see gather/PROVENANCE.md)."
+  },
+  "orderNotes": [
+    "Nehemiah: the printed edition gives ΝΕΕΜΙΑΣ as a book of its own after Ezra (ΕΣΔΡΑΣ, ten chapters). The source file has both under one book: Ezra is chapters 1 to 10 and Nehemiah is chapters 11 to 23.",
+    "The Song of the Three Children: the printed edition gives it in the Apocrypha, between the Epistle of Jeremiah and Susanna, and its Daniel 3 has thirty verses. The source file has it inside Daniel 3 as verses 24 to 90, and the printed verses 24 to 30 are its 91 to 97."
+  ],
+  "referenceNotes": [
+    "Chapter and verse numbers are those of the digital copy (eBible.org), a modern Septuagint numbering. They differ in places from the numbers Brenton prints.",
+    "Verses with a letter (\"2a\") are Greek text that stands where the Hebrew numbering has no verse; the letters belong to the copy (it uses no \"j\"). They were not compared one by one with the printed edition.",
+    "Proverbs: the printed edition numbers the matter the Greek moves (Hebrew 30:1-14 after 24:22, and so on) by its Hebrew chapter and verse, and prints 31:10-31 straight after 29:27. The copy numbers the same text 24:22a to 24:62 and leaves chapter 30 empty.",
+    "Joel has four chapters here and three in the printed edition; Malachi has three here and four in the printed edition (from its contents page).",
+    "Tobit 4: the copy numbers the verses after 7 as 7a to 7l and continues at 19.",
+    "Psalms: the copy counts a Psalm title as verse 1; the printed edition does not number the title, so its verse numbers there run one behind (read at Psalm 60, where the printed 8 is verse 9 here).",
+    "Where the numbers of a chapter skip, the copy has no verse under that number (corpus/VALIDATION.json, \"gaps\"): the Greek lacks the verse, or the copy numbers it differently. No verse was found to be lost in the comparison with the English of the same edition (corpus/COMPARE-ENGLISH.json)."
+  ],
+  "source": {
+    "publisher": "eBible.org",
+    "id": "grcbrent",
+    "url": "https://ebible.org/Scriptures/grcbrent_usfx.zip",
+    "archive": "grcbrent_usfx.zip",
+    "archiveSha256": "ff88d6bdd6f21f279b24fe7ebcefd7747991cc24f232df95a676c5609fc25356",
+    "file": "grcbrent_usfx.xml",
+    "fileSha256": "f3dcd9d937ddcb3f1c205d6a29153ad16b3b3f0e741fdf85df037ed5c187a44e"
+  },
+  "licence": "Public domain",
+  "changes": "Markup removed; paragraphs kept as a flag on the verse that begins one; line ends inside a verse made single spaces; books put in the order of the printed edition; chapter and verse numbers are those of the source file (see referenceNotes). No word or punctuation mark is changed except by a logged correction of a slip of the digital copy to the reading of the printed page (CORRECTIONS.json lists every one with its evidence).",
+  "readerChanges": "Laid out by this reader; no wording changed. The Greek names of the divisions of the library (Πεντάτευχος, Ἱστορικά, Ποιητικά, Προφῆται, Ἀπόκρυφα) are this reader’s labels.",
+  "facts": [
+    "The text is Sir Lancelot Brenton’s Greek text of the Septuagint with the Apocrypha (London: Samuel Bagster and Sons; the digital copy gives 1851), in the transcription published by eBible.org (grcbrent), which is in the public domain.",
+    "Brenton’s preface names his Greek text as the Vatican text (Valpy’s edition); it is a reading text, not a modern critical edition, and has no apparatus here.",
+    "The digital copy has typing slips. Several hundred were corrected to the reading of the printed page, each logged with the corpus; others remain. This reader corrects nothing further.",
+    "Verse numbers with a letter (2a, 2b) mark Greek text that stands where the Hebrew numbering has no verse; the letters belong to the digital copy; the notes under these limits say what is known of the numbering.",
+    "Where a number is skipped, this edition has no such verse; nothing has been supplied.",
+    "Greek words are read by the analyser GoLearn built for the Greek New Testament; Septuagint words it does not know are shown without a reading. Nothing here has been reviewed by a Septuagint scholar."
+  ],
+  "books": [
+    {
+      "reader": "Gen",
+      "code": "GEN",
+      "english": "Genesis",
+      "title": "ΓΕΝΕΣΙΣ",
+      "section": "Pentateuch",
+      "sha256": "306ff6891b581f8aaa53f4d370f139ac9a0405a76b323226ec7425e7eeb72fa9"
+    },
+    {
+      "reader": "Exod",
+      "code": "EXO",
+      "english": "Exodus",
+      "title": "ΕΞΟΔΟΣ",
+      "section": "Pentateuch",
+      "sha256": "cf6473c000242469467f2a73bd58615b7b64b5419e3b7edc04b491c4f6206109"
+    },
+    {
+      "reader": "Lev",
+      "code": "LEV",
+      "english": "Leviticus",
+      "title": "ΛΕΥΙΤΙΚΟΝ",
+      "section": "Pentateuch",
+      "sha256": "654e998c1c14409b81ec985b2780af3092cc7ca340e319483cc6a8556d4edce7"
+    },
+    {
+      "reader": "Num",
+      "code": "NUM",
+      "english": "Numbers",
+      "title": "ΑΡΙΘΜΟΙ",
+      "section": "Pentateuch",
+      "sha256": "cb594e531ac6d526a1c6bbacb2136b33b3a65a8188f822d3b912700aa6910e14"
+    },
+    {
+      "reader": "Deut",
+      "code": "DEU",
+      "english": "Deuteronomy",
+      "title": "ΔΕΥΤΕΡΟΝΟΜΙΟΝ",
+      "section": "Pentateuch",
+      "sha256": "ab51f21c170d11d7a675e287d78cdd069a951b2a35862f0047392e905404a6b8"
+    },
+    {
+      "reader": "Josh",
+      "code": "JOS",
+      "english": "Joshua",
+      "title": "ΙΗΣΟΥΣ ΝΑΥΗ",
+      "section": "History",
+      "sha256": "277229271048314c6eb7a9a1abc7936f2eb9b8d724f4111f4e8e8b088beccaad"
+    },
+    {
+      "reader": "Judg",
+      "code": "JDG",
+      "english": "Judges",
+      "title": "ΚΡΙΤΑΙ",
+      "section": "History",
+      "sha256": "14eeb4958cbb87dd597743b64d0bf093c5b126817a3b2f5beea8ee1e66e3d396"
+    },
+    {
+      "reader": "Ruth",
+      "code": "RUT",
+      "english": "Ruth",
+      "title": "ΡΟΥΘ",
+      "section": "History",
+      "sha256": "e8013b4e6ad5fd42697beafcd5bd1c2683ad0a560f39ed1a938ded4cee8061b3"
+    },
+    {
+      "reader": "1Sam",
+      "code": "1SA",
+      "english": "1 Kingdoms (1 Samuel)",
+      "title": "ΒΑΣΙΛΕΙΩΝ Α",
+      "section": "History",
+      "sha256": "9fb606b9108e774cec30be61b59b16ba770ac141c19be2ebb710160fe9f245e0"
+    },
+    {
+      "reader": "2Sam",
+      "code": "2SA",
+      "english": "2 Kingdoms (2 Samuel)",
+      "title": "ΒΑΣΙΛΕΙΩΝ Β",
+      "section": "History",
+      "sha256": "b2df8ec6910eba30ff884a95e17b1211aa69970eb93de51818e40539c702083f"
+    },
+    {
+      "reader": "1Kgs",
+      "code": "1KI",
+      "english": "3 Kingdoms (1 Kings)",
+      "title": "ΒΑΣΙΛΕΙΩΝ Γ",
+      "section": "History",
+      "sha256": "8a3672553f6ff12afc97a0c07c69d5c885f7d9d57deb1add3efe1096fb459246"
+    },
+    {
+      "reader": "2Kgs",
+      "code": "2KI",
+      "english": "4 Kingdoms (2 Kings)",
+      "title": "ΒΑΣΙΛΕΙΩΝ Δ",
+      "section": "History",
+      "sha256": "684b88a8074affeb111ba23cc85aefc0acd67abe3fa68de06c23631f1033b95c"
+    },
+    {
+      "reader": "1Chr",
+      "code": "1CH",
+      "english": "1 Paralipomenon (1 Chronicles)",
+      "title": "ΠΑΡΑΛΕΙΠΟΜΕΝΩΝ Α",
+      "section": "History",
+      "sha256": "99ebe28da87da8de30d8c6684796637df6c9738f96ddb767c657d073a7bb2e9f"
+    },
+    {
+      "reader": "2Chr",
+      "code": "2CH",
+      "english": "2 Paralipomenon (2 Chronicles)",
+      "title": "ΠΑΡΑΛΕΙΠΟΜΕΝΩΝ Β",
+      "section": "History",
+      "sha256": "8e1b9fa687d5509fd9a145e2c15a78a5aaa895e81a96610852a4608889a633d7"
+    },
+    {
+      "reader": "Ezra",
+      "code": "EZR",
+      "english": "Esdras (Ezra and Nehemiah)",
+      "title": "ΕΣΔΡΑΣ",
+      "section": "History",
+      "sha256": "d3d7358ae08c2150457901dc970cc3a5dd12103c7deb4aa8c0bd304303e220bd"
+    },
+    {
+      "reader": "Esth",
+      "code": "ESG",
+      "english": "Esther",
+      "title": "ΕΣΘΗΡ",
+      "section": "History",
+      "sha256": "8f4c1f60d5fda00069e264e0d2751134284aab912d7ef968cf5df15c3c0eace2"
+    },
+    {
+      "reader": "Job",
+      "code": "JOB",
+      "english": "Job",
+      "title": "ΙΩΒ",
+      "section": "Wisdom",
+      "sha256": "e7f89dc7e66d1e6f727131b09a467f015090a1342a61843b021a5065308f1ed4"
+    },
+    {
+      "reader": "Ps",
+      "code": "PSA",
+      "english": "Psalms",
+      "title": "ΨΑΛΜΟΙ",
+      "section": "Wisdom",
+      "sha256": "eeb02b4a5f25e34a61f7d8d97041ca577ba33695f645eec001963e25f4d38348"
+    },
+    {
+      "reader": "Prov",
+      "code": "PRO",
+      "english": "Proverbs",
+      "title": "ΠΑΡΟΙΜΙΑΙ ΣΑΛΩΜΩΝΤΟΣ",
+      "section": "Wisdom",
+      "sha256": "60f3167ee9228b613bcb2a3ef0b3983fb92c7136edf6e79c3f3b8a29c763f034"
+    },
+    {
+      "reader": "Eccl",
+      "code": "ECC",
+      "english": "Ecclesiastes",
+      "title": "ΕΚΚΛΗΣΙΑΣΤΗΣ",
+      "section": "Wisdom",
+      "sha256": "d3793d478b1b7c526f8e6b693a01ab436acd1aaff9a3ea05f82231829fc0c99f"
+    },
+    {
+      "reader": "Song",
+      "code": "SNG",
+      "english": "Song of Songs",
+      "title": "ΑΣΜΑ",
+      "section": "Wisdom",
+      "sha256": "efc1bfa33310e3d849b30c45457af8dfc4b6364024ca10e2ce38b491dab404b4"
+    },
+    {
+      "reader": "Isa",
+      "code": "ISA",
+      "english": "Isaiah",
+      "title": "ΗΣΑΙΑΣ",
+      "section": "Prophets",
+      "sha256": "9b44e67d6634a0e4465aa0bdd2905af8e5596edb7ee2424c9c2e7191082a07d5"
+    },
+    {
+      "reader": "Jer",
+      "code": "JER",
+      "english": "Jeremiah",
+      "title": "ΙΕΡΕΜΙΑΣ",
+      "section": "Prophets",
+      "sha256": "60a4ad6c733db0cc453e7492cd9460e7a84fadec34e8a0028a42169775e94714"
+    },
+    {
+      "reader": "Lam",
+      "code": "LAM",
+      "english": "Lamentations",
+      "title": "ΘΡΗΝΟΙ ΙΕΡΕΜΙΟΥ",
+      "section": "Prophets",
+      "sha256": "5cc2b2ef1f84a9cf5c8ba04f9dba9a7d6245455601f77e5f78558a1faf041aad"
+    },
+    {
+      "reader": "Ezek",
+      "code": "EZK",
+      "english": "Ezekiel",
+      "title": "ΙΕΖΕΚΙΗΛ",
+      "section": "Prophets",
+      "sha256": "e35557c4312f724147c88b1d9621a0261b04f2d1e7e6b23570410e2c85cfad57"
+    },
+    {
+      "reader": "Dan",
+      "code": "DAG",
+      "english": "Daniel",
+      "title": "ΔΑΝΙΗΛ",
+      "section": "Prophets",
+      "sha256": "f68824a85881785dc6445aa1aa13fcc386401c02d9fb0de2b98dc77ae0775e31"
+    },
+    {
+      "reader": "Hos",
+      "code": "HOS",
+      "english": "Hosea",
+      "title": "ΩΣΗΕ. Αʹ",
+      "section": "Prophets",
+      "sha256": "695c023fcf066cd44c2bb816b8e5dd73b9eb24122b58e828a51b0d7364bd7da2"
+    },
+    {
+      "reader": "Joel",
+      "code": "JOL",
+      "english": "Joel",
+      "title": "ΙΩΗΛ. Δʹ",
+      "section": "Prophets",
+      "sha256": "c3ea66c8d62250c55daf38738d46838697641ec25ff54984ed8daaabd9c85156"
+    },
+    {
+      "reader": "Amos",
+      "code": "AMO",
+      "english": "Amos",
+      "title": "ΑΜΩΣ. Βʹ",
+      "section": "Prophets",
+      "sha256": "466bf9c13f70a5208aa26fe7e9d525d66af64b3f65acf9f73cba1afe6470981f"
+    },
+    {
+      "reader": "Obad",
+      "code": "OBA",
+      "english": "Obadiah",
+      "title": "ΟΒΔΕΙΟΥ. Εʹ",
+      "section": "Prophets",
+      "sha256": "0f5c3734c6f0fc10d01fcc1e7dccf37681aed96095e99afa8a12a62adc847690"
+    },
+    {
+      "reader": "Jonah",
+      "code": "JON",
+      "english": "Jonah",
+      "title": "ΙΩΝΑΣ. ϛʹ",
+      "section": "Prophets",
+      "sha256": "037c14f2354c21931b25f12590c3c842f9d96440e2f7ef397d08e3b9b673d5cf"
+    },
+    {
+      "reader": "Mic",
+      "code": "MIC",
+      "english": "Micah",
+      "title": "ΜΙΧΑΙΑΣ. Γʹ",
+      "section": "Prophets",
+      "sha256": "cec232b1e0b202414786106c0079bc0cda232b6afc98d980942d970a21635f5b"
+    },
+    {
+      "reader": "Nah",
+      "code": "NAM",
+      "english": "Nahum",
+      "title": "ΝΑΟΥΜ. Ζʹ",
+      "section": "Prophets",
+      "sha256": "f23405e0cc65e9037efb47340404aa8f50088b7fcc484cd852242bc2a20e0f97"
+    },
+    {
+      "reader": "Hab",
+      "code": "HAB",
+      "english": "Habakkuk",
+      "title": "ΑΜΒΑΚΟΥΜ. Ηʹ",
+      "section": "Prophets",
+      "sha256": "f61b4453ee99619c095ef8b46036efe8f1973564ef735de9e024db03ce5250d4"
+    },
+    {
+      "reader": "Zeph",
+      "code": "ZEP",
+      "english": "Zephaniah",
+      "title": "ΣΟΦΟΝΙΑΣ. Θʹ",
+      "section": "Prophets",
+      "sha256": "a7029bbe5c73336fc7f31ce642a847b92797a403e9a863353efedb5a6cde3042"
+    },
+    {
+      "reader": "Hag",
+      "code": "HAG",
+      "english": "Haggai",
+      "title": "ΑΓΓΑΙΟΣ. Ιʹ",
+      "section": "Prophets",
+      "sha256": "221db6071e6444e845c7c06e47b74b1ce37df372feac723ca4f4b36e6ecc0c5a"
+    },
+    {
+      "reader": "Zech",
+      "code": "ZEC",
+      "english": "Zechariah",
+      "title": "ΖΑΧΑΡΙΑΣ. ΙΑʹ",
+      "section": "Prophets",
+      "sha256": "7b163696c329b24e66a854a09d73583005f9f965ba8a4aefe073d8988e46db0a"
+    },
+    {
+      "reader": "Mal",
+      "code": "MAL",
+      "english": "Malachi",
+      "title": "ΜΑΛΑΧΙΑΣ. ΙΒʹ",
+      "section": "Prophets",
+      "sha256": "c28029946447d92e3d0dd2e34ba45f5f2c6d2aa432a8b3953a489ac28eadca14"
+    },
+    {
+      "reader": "1Esd",
+      "code": "1ES",
+      "english": "1 Esdras",
+      "title": "ΕΣΔΡΑΣ. Αʹ",
+      "section": "Apocrypha",
+      "sha256": "d98d84323afba116926214d0096b01f56f99a5472b5647e66b345be697f9f861"
+    },
+    {
+      "reader": "Tob",
+      "code": "TOB",
+      "english": "Tobit",
+      "title": "ΤΩΒΙΤ",
+      "section": "Apocrypha",
+      "sha256": "369627bf60163b6e7ddd17678ed142a0ff72bd9c5815cc7ad9f49d963bab2784"
+    },
+    {
+      "reader": "Jdt",
+      "code": "JDT",
+      "english": "Judith",
+      "title": "ΙΟΥΔΙΘ",
+      "section": "Apocrypha",
+      "sha256": "7fc44e55ffcc023bed1c226eb11d0141db66f14553486e467a891f4d0affe63b"
+    },
+    {
+      "reader": "Wis",
+      "code": "WIS",
+      "english": "Wisdom of Solomon",
+      "title": "ΣΟΦΙΑ ΣΑΛΩΜΩΝ",
+      "section": "Apocrypha",
+      "sha256": "6ffacc1d33f41f8a97c430dfeeedbd17aa1fde91c79e11122b3e94fe36b3b9d5"
+    },
+    {
+      "reader": "Sir",
+      "code": "SIR",
+      "english": "Sirach",
+      "title": "ΣΟΦΙΑ ΣΕΙΡΑΧ",
+      "section": "Apocrypha",
+      "sha256": "8eaa18fe713e7ae40b2870950f58064d50b3ea538c49b9cc0adc76339c19b120"
+    },
+    {
+      "reader": "Bar",
+      "code": "BAR",
+      "english": "Baruch",
+      "title": "ΒΑΡΟΥΧ",
+      "section": "Apocrypha",
+      "sha256": "9b7f72a3bbfe7aa5b0a94314232730dfe8daabee526c8d6839e4d7edb488849c"
+    },
+    {
+      "reader": "EpJer",
+      "code": "LJE",
+      "english": "Letter of Jeremiah",
+      "title": "ΕΠΙΣΤΟΛΗ ΙΕΡΕΜΙΟΥ",
+      "section": "Apocrypha",
+      "sha256": "70a19267ca690b378fd151a3965fee94a92811c88698ceafa78296764b184491"
+    },
+    {
+      "reader": "Sus",
+      "code": "SUS",
+      "english": "Susanna",
+      "title": "ΣΩΣΑΝΝΑ",
+      "section": "Apocrypha",
+      "sha256": "ee325a5b107c58819016abff88ba044e3d5c046eb917c148aa84088e955c34a1"
+    },
+    {
+      "reader": "Bel",
+      "code": "BEL",
+      "english": "Bel and the Dragon",
+      "title": "ΒΗΛ ΚΑΙ ΔΡΑΚΩΝ",
+      "section": "Apocrypha",
+      "sha256": "63533dc4903c3d5ef1cfe3bfaec28af96a9ea7381db6d28c522d4a4bddbf75c5"
+    },
+    {
+      "reader": "1Macc",
+      "code": "1MA",
+      "english": "1 Maccabees",
+      "title": "ΜΑΚΚΑΒΑΙΩΝ Αʹ",
+      "section": "Apocrypha",
+      "sha256": "f34dc3ff91cc69fdcaf67921a83e81d3bd8998ef66b39ebf39ba1bfd9ced5069"
+    },
+    {
+      "reader": "2Macc",
+      "code": "2MA",
+      "english": "2 Maccabees",
+      "title": "ΜΑΚΚΑΒΑΙΩΝ Βʹ",
+      "section": "Apocrypha",
+      "sha256": "df602e0b3d65781cf8713a56cca39dd2aebc149f9081bda2e516dd9ecba530aa"
+    },
+    {
+      "reader": "3Macc",
+      "code": "3MA",
+      "english": "3 Maccabees",
+      "title": "ΜΑΚΚΑΒΑΙΩΝ Γʹ",
+      "section": "Apocrypha",
+      "sha256": "200eb4fe2bbebb7a3c5a076d61a840eaacdb4a5712af88bf813813cf09829b90"
+    },
+    {
+      "reader": "4Macc",
+      "code": "4MA",
+      "english": "4 Maccabees",
+      "title": "ΜΑΚΚΑΒΑΙΩΝ Δʹ",
+      "section": "Apocrypha",
+      "sha256": "30463ab166f9e1f06dfa365397f7c28297de4a86cb11b5d52ff8c49dffde2d00"
+    },
+    {
+      "reader": "PrMan",
+      "code": "MAN",
+      "english": "Prayer of Manasseh",
+      "title": "ΠΡΟΣΕΥΧΗ ΜΑΝΑΣΣΗ ΥΙΟΥ ΕΖΕΚΙΟΥ",
+      "section": "Apocrypha",
+      "sha256": "af4238688a1919c11b539b121ef4e4f5853d3a333e9feba01bec766bd4d2dbc9"
+    }
+  ],
+  "files": "The JSON files of this folder are the text as Septuaginta reads it: the corpus's verses with an ordinal per chapter that is the reader's own address and not a citation (the verse labels are the edition's). The text is in the public domain."
+}
